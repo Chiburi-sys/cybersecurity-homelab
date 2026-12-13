@@ -124,7 +124,7 @@ Verify: https://coursera.org/verify/professional-cert/G1ZK71XXEX93
 
 - **GitHub:** [Chiburi-sys/cybersecurity-homelab](https://github.com/Chiburi-sys/cybersecurity-homelab)  
 - **Resume / cover letter:** Available on request (not stored in this repository)  
-- **LinkedIn:** Profile link can be shared on request (URL not published here yet)  
+- **LinkedIn:** [linkedin.com/in/stacy-bostick-4403a4396](https://www.linkedin.com/in/stacy-bostick-4403a4396/)  
 - **Cert verify:** [Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/G1ZK71XXEX93)
 
 Open to Junior / Tier-1 SOC Analyst roles — remote or Kentucky on-site — while relocating to the Ricetown, KY area.
