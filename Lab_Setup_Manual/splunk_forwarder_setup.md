@@ -59,7 +59,7 @@ index=main host="WINDOWS" source="WinEventLog:Security"
 | stats count by source
 ```
 
-📸 **Screenshots:** `Screenshots/Win11/Win11_Splunk_*.png`
+**Screenshots:** [`Win11_Splunk_Logged_in.png`](../Screenshots/Win11/Win11_Splunk_Logged_in.png), [`Win11_Splunk_Health.png`](../Screenshots/Win11/Win11_Splunk_Health.png), [`Win11_Splunk_Search_and_Reporting.png`](../Screenshots/Win11/Win11_Splunk_Search_and_Reporting.png), [`Win11_Editing_input_for_splunk.png`](../Screenshots/Win11/Win11_Editing_input_for_splunk.png)
 
 ---
 

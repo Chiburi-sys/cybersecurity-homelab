@@ -100,7 +100,8 @@ index=main EventCode=4625 earliest=-15m
 
 📸 **Screenshot: Splunk table showing failed logins with 192.168.50.30 as source**
 
-Save as: `Screenshots/Splunk/Splunk_password_spray_failed_logins.png`
+Existing capture: [`Screenshots/Splunk/Splunk_failed_logins_4625_table.png`](../Screenshots/Splunk/Splunk_failed_logins_4625_table.png)  
+Also: [`Screenshots/Splunk/splunk_failed_logins_4625_brute_force.png`](../Screenshots/Splunk/splunk_failed_logins_4625_brute_force.png)
 
 **Query 2 — Check if any login succeeded:**
 
@@ -115,7 +116,7 @@ index=main (EventCode=4625 OR EventCode=4624) Source_Network_Address="192.168.50
 
 ![Splunk Attack Timeline](../Screenshots/Splunk/Splunk_attack_timeline_fail_to_success.png)
 
-Save as: `Screenshots/Splunk/Splunk_password_spray_timeline.png`
+Existing capture: [`Screenshots/Splunk/Splunk_attack_timeline_fail_to_success.png`](../Screenshots/Splunk/Splunk_attack_timeline_fail_to_success.png)
 
 **Query 3 — Count by account:**
 
@@ -129,7 +130,7 @@ index=main EventCode=4625 Source_Network_Address="192.168.50.30" earliest=-15m
 
 ![Splunk Failed Logins Timechart](../Screenshots/Splunk/Splunk_failed_logins_timechart.png)
 
-Save as: `Screenshots/Splunk/Splunk_password_spray_by_account.png`
+Existing capture: [`Screenshots/Splunk/Splunk_failed_logins_timechart.png`](../Screenshots/Splunk/Splunk_failed_logins_timechart.png)
 
 ---
 
@@ -164,7 +165,7 @@ impacket-GetUserSPNs 'cybersec.local/j.smith:Password123!' -dc-ip 192.168.50.5 -
 
 ![Kali Kerberoasting Clock Skew Error](../Screenshots/Kali_Linux/AD_Attacks/Kali_kerberoasting_clock_skew_error.png)
 
-Save as: `Screenshots/Kali_Linux/AD_Attacks/Kali_kerberoasting_live.png`
+Existing capture: [`Screenshots/Kali_Linux/AD_Attacks/Kali_kerberoasting_clock_skew_error.png`](../Screenshots/Kali_Linux/AD_Attacks/Kali_kerberoasting_clock_skew_error.png)
 
 ### Step 3: Detect in Splunk (Browser)
 
@@ -176,7 +177,7 @@ index=main EventCode=4769 earliest=-15m
 
 📸 **Screenshot: Splunk showing the TGS request event — look for Encryption Type 0x17 (RC4)**
 
-Save as: `Screenshots/Splunk/Splunk_kerberoasting_detection.png`
+No dedicated Kerberoasting Splunk screenshot is in the repo. If EventCode 4769 is missing, use the clock-skew Kali capture and say so.
 
 ### Step 3b: If No EventCode 4769 Appears
 
@@ -202,7 +203,7 @@ nmap -sT -p 1-1000 192.168.50.20
 
 ![Kali Nmap Scan Results](../Screenshots/Kali_Linux/Kali_nmap_enum4linux_with_splunk.png)
 
-Save as: `Screenshots/Kali_Linux/AD_Attacks/Kali_nmap_win11_live.png`
+Existing capture: [`Screenshots/Kali_Linux/Kali_nmap_enum4linux_with_splunk.png`](../Screenshots/Kali_Linux/Kali_nmap_enum4linux_with_splunk.png)
 
 ### Step 2: Detect in Splunk
 
@@ -213,7 +214,7 @@ index=main src_ip="192.168.50.30" dest_ip="192.168.50.20" earliest=-15m
 
 📸 **Screenshot: Splunk showing 1000 unique ports from one IP — port scan confirmed**
 
-Save as: `Screenshots/Splunk/Splunk_nmap_detection.png`
+No dedicated nmap-detection screenshot is filed. Related alert config: [`Screenshots/Splunk/Splunk_alert_port_scan_config_v2.png`](../Screenshots/Splunk/Splunk_alert_port_scan_config_v2.png)
 
 ---
 
@@ -229,7 +230,7 @@ enum4linux -a 192.168.50.5
 
 ![Kali Enum4linux Enumeration](../Screenshots/Kali_Linux/Kali_nmap_enum4linux_with_splunk.png)
 
-Save as: `Screenshots/Kali_Linux/AD_Attacks/Kali_enum4linux_dc01.png`
+Existing capture: [`Screenshots/Kali_Linux/Kali_nmap_enum4linux_with_splunk.png`](../Screenshots/Kali_Linux/Kali_nmap_enum4linux_with_splunk.png)
 
 ### Step 2: Detect in Splunk
 
@@ -241,7 +242,7 @@ index=main EventCode=4662 earliest=-15m
 
 📸 **Screenshot: Splunk showing LDAP query events from the enumeration**
 
-Save as: `Screenshots/Splunk/Splunk_enum4linux_detection.png`
+No dedicated enum4linux Splunk screenshot is filed.
 
 ---
 
@@ -255,7 +256,7 @@ Go to Splunk → Dashboards → **SOC Analyst Dashboard**
 
 ![Splunk SOC Dashboard with Live Data](../Screenshots/Splunk/Splunk_SOC_dashboard_with_data.png)
 
-Save as: `Screenshots/Splunk/Splunk_SOC_dashboard_live.png`
+Existing capture: [`Screenshots/Splunk/Splunk_SOC_dashboard_with_data.png`](../Screenshots/Splunk/Splunk_SOC_dashboard_with_data.png)
 
 ---
 
@@ -267,7 +268,7 @@ Go to Splunk → Activity → **Triggered Alerts**
 
 📸 **Screenshot: List of alerts that fired from your attacks — Brute Force, Port Scan, etc.**
 
-Save as: `Screenshots/Splunk/Splunk_triggered_alerts.png`
+No triggered-alerts list screenshot is filed. Alert configuration captures are in [`Screenshots/Splunk/`](../Screenshots/Splunk/).
 
 ---
 
