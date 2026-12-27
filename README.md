@@ -1,76 +1,106 @@
-# Cybersecurity Homelab — Stacy Bostick
+# Stacy Bostick — SOC Tier 1 portfolio
 
-Hands-on **SOC / detection** portfolio: attack simulation → SIEM alerts → Tier-1 triage → tickets and incident reports in a fully virtualized lab.
+This is a **learning portfolio**. I am still learning, still employed at Gulfstream as a painter, and relocating to the Ricetown, KY area (currently based in Georgia).
 
-**Target role:** Junior / Tier-1 SOC Analyst  
-**Work preference:** Remote preferred; Kentucky on-site welcome  
-**Location:** Relocating to the Ricetown, KY area (currently based in Georgia while employed)
-
-**Certification:** [Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/G1ZK71XXEX93) (Coursera / Google Career Certificates) — completed January 2026  
+**Target role:** SOC Tier 1 / junior SOC  
+**Work preference:** Remote preferred; Kentucky on-site only if the commute from Ricetown is realistic  
+**Certification:** [Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/G1ZK71XXEX93) — completed January 20, 2026  
 Verify: https://coursera.org/verify/professional-cert/G1ZK71XXEX93
+
+Hands-on practice is home-lab SOC work: Splunk, Wazuh, Sysmon, Active Directory, triage, tickets, and incident writeups. Attack-simulation and pentest notes stay in the repo because they generate the alerts I practiced triaging. They are labeled lab or planned work and are not the lead story.
 
 ---
 
 ## Start here
 
-| Doc | Why it matters |
-|-----|----------------|
-| [Lab Architecture](Lab_Setup_Manual/00_Lab_Architecture.md) | Full lab topology (AD, Splunk, Wazuh, Kali) |
-| [Alert Triage Log](SOC_Analyst/alert_triage_log.md) | Tier-1 shift: 10 alerts with TP/FP/benign verdicts and SPL |
-| [Incident Report — SMB Brute Force](Incident_Reports/001_brute_force_smb.md) | End-to-end detection, investigation, and closure writeup |
+| Order | What to open | Why it matters |
+|------:|--------------|----------------|
+| 1 | [SOC Analyst folder](SOC_Analyst/README.md) | Tier 1 lab simulation: triage, tickets, escalation, shift handoff |
+| 2 | [Alert triage log](SOC_Analyst/alert_triage_log.md) | 10-alert lab shift with TP / FP / benign verdicts and SPL |
+| 3 | [Tickets SOC-001 to SOC-005](SOC_Analyst/tickets/) | Lab tickets written from the practice shift |
+| 4 | [SMB brute-force incident](Incident_Reports/001_brute_force_smb.md) | Lab incident writeup from detection through closure |
+| 5 | [Splunk and Wazuh screenshots](Screenshots/README.md) | Dashboards, failed-logon searches, alert configuration |
+
+**Honest labels:** the items above are lab or certificate work. Web-app testing (DVWA / Juice Shop / SQL injection) is **planned**, not complete. Lab dates in the writeups are practice dates, not job dates.
 
 ---
 
-## Lab Overview
+## Who I am
 
-- **Host OS:** Garuda Linux (KDE Plasma)  
+- **Name:** Stacy Bostick  
+- **Current work:** Painter at Gulfstream (still employed)  
+- **Goal:** Entry-level SOC analyst work while I keep learning  
+- **Location:** Relocating to Ricetown, KY; currently based in Georgia  
+- **GitHub:** [Chiburi-sys/cybersecurity-homelab](https://github.com/Chiburi-sys/cybersecurity-homelab)  
+- **LinkedIn:** [linkedin.com/in/stacy-bostick-4403a4396](https://www.linkedin.com/in/stacy-bostick-4403a4396/)  
+- **Certificate:** [Coursera verify link](https://coursera.org/verify/professional-cert/G1ZK71XXEX93)
+
+Resume is available on request. It is not stored in this repository.
+
+---
+
+## Lab SOC evidence
+
+| Evidence | Status | Path |
+|----------|--------|------|
+| Alert triage log (10 lab alerts) | Lab simulation, dated 2026-03-02 | [SOC_Analyst/alert_triage_log.md](SOC_Analyst/alert_triage_log.md) |
+| Tickets SOC-001 to SOC-005 | Lab simulation | [SOC_Analyst/tickets/](SOC_Analyst/tickets/) |
+| Shift handoff example | Lab simulation | [SOC_Analyst/shift_handoff_example.md](SOC_Analyst/shift_handoff_example.md) |
+| SMB brute-force incident | Lab simulation | [Incident_Reports/001_brute_force_smb.md](Incident_Reports/001_brute_force_smb.md) |
+| Other incident reports | Lab simulations | [Incident_Reports/](Incident_Reports/README.md) |
+| Splunk searches, alerts, dashboards | Lab | [Splunk_SIEM/](Splunk_SIEM/README.md), [Screenshots/Splunk/](Screenshots/Splunk/) |
+| Wazuh alerts, FIM, rule notes | Lab / host practice | [Wazuh_SIEM/](Wazuh_SIEM/README.md), [Screenshots/Wazuh/](Screenshots/Wazuh/) |
+| Google Cybersecurity Certificate | Completed Jan 20, 2026 | [Coursera verify](https://coursera.org/verify/professional-cert/G1ZK71XXEX93) |
+
+---
+
+## Folder map (SOC first)
+
+| Folder | What an employer will find |
+|--------|----------------------------|
+| [`SOC_Analyst/`](SOC_Analyst/README.md) | Tier 1 lab simulation: triage, tickets, IOC notes, escalation, handoff |
+| [`Incident_Reports/`](Incident_Reports/README.md) | Lab incident reports and playbooks |
+| [`Splunk_SIEM/`](Splunk_SIEM/README.md) | Splunk queries, alerts, Sysmon notes |
+| [`Wazuh_SIEM/`](Wazuh_SIEM/README.md) | Wazuh setup notes, custom rules, tuning practice |
+| [`Screenshots/`](Screenshots/README.md) | Lab captures, grouped so Splunk/Wazuh evidence is easy to find |
+| [`Lab_Setup_Manual/`](Lab_Setup_Manual/README.md) | How the lab was built |
+| [`Active_Directory/`](Active_Directory/README.md) | DC01 build notes plus Kerberoasting / BloodHound lab notes |
+| [`Attack_Simulation/`](Attack_Simulation/README.md) | Lab telemetry generators (nmap, brute force, spray). SQL injection is **planned** |
+| [`Web_App_Pentesting/`](Web_App_Pentesting/README.md) | **Planned** — DVWA / Juice Shop stubs only |
+| [`Personal_Study/`](Personal_Study/) | Interview and study notes |
+
+Attack and pentest folders stay available, labeled, after the SOC evidence.
+
+---
+
+## What I practiced (junior level)
+
+- Reading Windows Security / Sysmon events in Splunk and writing basic SPL  
+- Checking Wazuh alerts, including FIM events  
+- Writing a verdict (true positive, false positive, or benign) and a short ticket  
+- Documenting a lab incident with timeline, evidence, and next steps  
+- Building the lab: VirtualBox, Windows Server AD, Ubuntu Splunk, Docker Wazuh  
+
+I am still learning. This is home-lab practice, not paid SOC employment.
+
+---
+
+## Lab snapshot
+
+- **Host:** Garuda Linux  
 - **Virtualization:** VirtualBox  
-- **Network:** Internal (LabNet, 192.168.50.0/24)  
-- **Domain:** cybersec.local  
-- **Domain Controller:** Windows Server 2022 (DC01)  
-- **SIEM Pipeline 1 (Splunk):** Splunk Enterprise (Ubuntu Server) + Sysmon + Universal Forwarder  
-- **SIEM Pipeline 2 (Wazuh):** Wazuh Manager/Indexer/Dashboard (Docker) + Wazuh Agent  
-- **Attack Simulation:** Kali Linux
-
----
-
-## Folder Structure
-
-| Folder | Description |
-|--------|-------------|
-| `Active_Directory/` | AD DS setup, Kerberoasting attack, BloodHound analysis |
-| `Lab_Setup_Manual/` | Step-by-step guides for the lab build |
-| `Attack_Simulation/` | Nmap, CrackMapExec, password spraying, Kerberoasting (web SQLi: Planned) |
-| `Incident_Reports/` | SOC-style incident documentation and response playbooks |
-| `Screenshots/` | Visual evidence organized by OS/tool |
-| `SOC_Analyst/` | Tier-1 SOC simulation — triage, tickets, escalation |
-| `Splunk_SIEM/` | Splunk Enterprise setup, SPL queries, and SOC dashboards |
-| `Wazuh_SIEM/` | Wazuh Manager (Docker) setup, custom XML rules, SOAR automation, and rootkit detection |
-| `Web_App_Pentesting/` | **Planned** — DVWA / Juice Shop findings (stubs only) |
-| `Personal_Study/` | Interview prep and lab study notes |
-
----
-
-## Skills Demonstrated
-
-- **SIEM Deployment** — Splunk Enterprise & Wazuh Manager (Docker) installation and configuration  
-- **Active Directory** — Domain controller setup, user/group management, GPO basics  
-- **Detection Engineering** — Custom SPL queries (Splunk), XML rules (Wazuh), and SOAR playbooks (Discord/Active Response)  
-- **Attack Simulation** — Kerberoasting, password spraying, nmap, SMB brute force (for detection validation)  
-- **Incident Response** — SOC-style reports, playbooks, MITRE ATT&CK mapping  
-- **Forensic Investigation** — Using system-native tools (`pacman`, `stat`, `shadow`) to triage and validate security anomalies  
-- **Network Architecture** — 4-VM isolated lab + Dockerized SIEM with static IP topology  
-- **Documentation** — Structured markdown with screenshots for review and hiring conversations  
-
----
-
-## Lab Topology
+- **Lab network:** LabNet, `192.168.50.0/24`, domain `cybersec.local`  
+- **DC01:** Windows Server 2022 (`192.168.50.5`)  
+- **Splunk:** Ubuntu Server (`192.168.50.10`) + Universal Forwarder / Sysmon  
+- **Wazuh:** Docker stack on the host + agents  
+- **Win11:** `192.168.50.20`  
+- **Kali:** `192.168.50.30` (used to generate lab alerts)
 
 ```
                     ┌──────────────────────────┐
-                    │    VirtualBox Host Admin  │
-                    │    Garuda Linux (KDE)     │
-                    │    + Docker (Wazuh Stack) │
+                    │    VirtualBox Host       │
+                    │    Garuda Linux          │
+                    │    + Docker (Wazuh)      │
                     └────────────┬─────────────┘
                                  │
                       Internal Network: LabNet
@@ -81,54 +111,19 @@ Verify: https://coursera.org/verify/professional-cert/G1ZK71XXEX93
 ┌─────┴──────┐  ┌──────┴──────┐     ┌──────┴──────┐  ┌──────┴──────┐
 │ DC01       │  │ Ubuntu      │     │ Win11       │  │ Kali        │
 │ .50.5      │  │ .50.10      │     │ .50.20      │  │ .50.30      │
-│ AD DS / DNS│  │ Splunk SIEM │     │ Sysmon +    │  │ Attacker    │
-│ Forwarder  │  │ Indexer     │     │ Forwarder   │  │ Nmap / CME  │
+│ AD DS / DNS│  │ Splunk      │     │ Sysmon +    │  │ Lab alerts  │
 └────────────┘  └─────────────┘     └─────────────┘  └─────────────┘
 ```
 
----
-
-## Key Documents
-
-### Lab build
-
-- [Lab Architecture Diagram](Lab_Setup_Manual/00_Lab_Architecture.md) — Full lab topology  
-- [IP Address Map](Lab_Setup_Manual/01_IP_Address_Map.md) — Static IP assignments  
-- [AD DS Setup Guide](Lab_Setup_Manual/ad_setup_guide.md) — Domain controller setup  
-- [`splunk_setup.md`](Lab_Setup_Manual/splunk_setup.md) — Splunk Linux installation  
-- [`wazuh_setup.md`](Lab_Setup_Manual/wazuh_setup.md) — Wazuh Docker deployment  
-
-### SIEM / detection
-
-- [`wazuh_detection_engineering.md`](Wazuh_SIEM/wazuh_detection_engineering.md) — Wazuh rules & SOAR logic  
-- [`vulnerability_assessment.md`](Wazuh_SIEM/vulnerability_assessment.md) — Wazuh vulnerability reporting  
-- [`rootkit_anomaly_detection.md`](Wazuh_SIEM/rootkit_anomaly_detection.md) — Rootkit/anomaly detection report  
-- [`walkthrough_anomaly_tuning.md`](Wazuh_SIEM/walkthrough_anomaly_tuning.md) — SIEM tuning & forensic triage  
-
-### SOC / incident response
-
-- [`alert_triage_log.md`](SOC_Analyst/alert_triage_log.md) — Tier-1 shift: 10 alerts with TP/FP/benign verdicts and SPL  
-- [`hands_on_lab_walkthrough.md`](SOC_Analyst/hands_on_lab_walkthrough.md) — Step-by-step SOC lab guide  
-- [`001_brute_force_smb.md`](Incident_Reports/001_brute_force_smb.md) — SMB brute force incident  
-- [`002_ad_password_spray.md`](Incident_Reports/002_ad_password_spray.md) — AD password spray incident  
-- [`002_wazuh_fim_alert.md`](Incident_Reports/002_wazuh_fim_alert.md) — Wazuh FIM alert incident  
-
-### Planned (not complete)
-
-- [DVWA Setup Guide](Lab_Setup_Manual/dvwa_setup_guide.md) — Web application target (**Planned**)  
-- [`Web_App_Pentesting/`](Web_App_Pentesting/) — Juice Shop / DVWA findings (**Planned**)  
+Build notes: [Lab architecture](Lab_Setup_Manual/00_Lab_Architecture.md) · [IP map](Lab_Setup_Manual/01_IP_Address_Map.md)
 
 ---
 
 ## Contact
 
 - **GitHub:** [Chiburi-sys/cybersecurity-homelab](https://github.com/Chiburi-sys/cybersecurity-homelab)  
-- **Resume / cover letter:** Available on request (not stored in this repository)  
 - **LinkedIn:** [linkedin.com/in/stacy-bostick-4403a4396](https://www.linkedin.com/in/stacy-bostick-4403a4396/)  
-- **Cert verify:** [Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/G1ZK71XXEX93)
+- **Certificate:** [coursera.org/verify/professional-cert/G1ZK71XXEX93](https://coursera.org/verify/professional-cert/G1ZK71XXEX93)  
+- **Resume:** Available on request (not stored in this repository)
 
-Open to Junior / Tier-1 SOC Analyst roles — remote or Kentucky on-site — while relocating to the Ricetown, KY area.
-
----
-
-Thanks for visiting.
+Open to SOC Tier 1 / junior SOC roles — remote preferred — while relocating to Ricetown, KY.

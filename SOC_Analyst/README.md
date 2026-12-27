@@ -1,26 +1,32 @@
-# SOC Analyst Simulation
+# SOC Analyst lab simulation
 
-This folder simulates a Tier 1 SOC Analyst workday using real alert data from the home lab. It demonstrates alert triage, incident ticketing, investigation workflows, and shift communication skills.
+**Status:** Lab practice for SOC Tier 1 skills. This is home-lab work, not production SOC employment.
+
+This folder is the first stop after the front page. It shows a practice shift: alert queue, verdicts, tickets, escalation notes, and a handoff.
 
 ---
 
-## Contents
+## Start with these
 
 | Document | Purpose |
 |----------|---------|
-| `alert_triage_log.md` | 10-alert queue with TP/FP/Benign verdicts |
-| `tickets/SOC-001.md` – `SOC-005.md` | ServiceNow-style incident tickets |
-| `escalation_procedures.md` | When to handle vs. escalate to Tier 2 |
-| `ioc_investigation.md` | IOC investigation checklist and workflow |
-| `shift_handoff_example.md` | End-of-shift handoff report |
-| `log_analysis_exercises.md` | 10 interview-style Splunk questions + solutions |
-| `hands_on_lab_walkthrough.md` | Step-by-step guide for live lab practice |
-| `training_simulation_plan.md` | Training / simulation scenario outline |
-| [**vulnerability_assessment.md**](../Wazuh_SIEM/vulnerability_assessment.md) | **Proactive Analysis:** CVE reporting and risk posture |
-| [**rootkit_anomaly_detection.md**](../Wazuh_SIEM/rootkit_anomaly_detection.md) | **Advanced Triage:** Forensic investigation of "Trojaned" binaries |
+| [alert_triage_log.md](alert_triage_log.md) | 10-alert lab shift with TP / FP / benign verdicts and SPL |
+| [tickets/](tickets/) | Tickets SOC-001 through SOC-005 |
+| [shift_handoff_example.md](shift_handoff_example.md) | End-of-shift handoff |
+| [escalation_procedures.md](escalation_procedures.md) | When to handle vs. escalate in the lab scenario |
+| [ioc_investigation.md](ioc_investigation.md) | IOC checklist used in the lab |
+| [log_analysis_exercises.md](log_analysis_exercises.md) | Splunk practice questions |
+| [hands_on_lab_walkthrough.md](hands_on_lab_walkthrough.md) | Lab steps and the screenshots that actually exist |
+| [training_simulation_plan.md](training_simulation_plan.md) | Training outline |
+
+Related lab writeups:
+
+- [Wazuh vulnerability notes](../Wazuh_SIEM/vulnerability_assessment.md)
+- [Wazuh rootkit / anomaly notes](../Wazuh_SIEM/rootkit_anomaly_detection.md)
+- [Incident reports](../Incident_Reports/README.md)
 
 ---
 
 ## Goal
 
-Demonstrate the day-to-day skills required for a Tier 1 SOC Analyst role: monitoring, triage, investigation, documentation, and escalation.
+Show junior SOC habits: monitor, triage, document, and escalate. All alerts here come from the home lab.
